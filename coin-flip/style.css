@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:#14161f;color:#eee;display:flex;justify-content:center}
+main{width:min(420px,92vw);padding:2rem 0;text-align:center}
+.scene{perspective:800px;height:160px;display:flex;justify-content:center;margin:1.5rem 0}
+.coin{width:150px;height:150px;position:relative;transform-style:preserve-3d}
+.face{position:absolute;inset:0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.3rem;color:#222;border:6px solid rgba(0,0,0,.25);backface-visibility:hidden;box-shadow:inset 0 0 20px rgba(0,0,0,.25)}
+.back{transform:rotateY(180deg)}
+.coin.flipping{animation:toss var(--dur) ease-in-out}
+@keyframes toss{0%{translate:0 0}50%{translate:0 -60px}100%{translate:0 0}}
+#result{font-size:1.4rem;min-height:2rem}
+.controls{display:flex;gap:.75rem;justify-content:center}
+button{font:inherit;padding:.6rem 1.2rem;border:0;border-radius:8px;background:#4f7cff;color:#fff;cursor:pointer}
+button.secondary{background:#3a3f55}
+button:disabled{opacity:.5;cursor:not-allowed}
+.history{margin-top:2rem;background:#1e2130;border-radius:10px;overflow:hidden;text-align:left}
+.toggle{width:100%;display:flex;justify-content:space-between;background:#262a3d;border-radius:0}
+#panel{padding:.5rem 1rem 1rem}
+#panel[hidden]{display:none}
+#list{max-height:240px;overflow:auto;padding-left:1.5rem;margin:0}
+#list li{padding:.2rem 0}
+#stats{color:#9aa}
+.empty{color:#889}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coin Flip</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Coin Flip</h1>
+    <div class="scene"><div class="coin" id="coin">
+      <div class="face front" id="front"></div>
+      <div class="face back" id="back"></div>
+    </div></div>
+    <p id="result" aria-live="polite">Ready to flip?</p>
+    <div class="controls">
+      <button id="flip">Flip Coin</button>
+      <button id="reset" class="secondary">Reset History</button>
+    </div>
+    <section class="history">
+      <button id="toggle" class="toggle" aria-expanded="true" aria-controls="panel">
+        <span>History (<span id="count">0</span>)</span><span id="chev">▾</span>
+      </button>
+      <div id="panel">
+        <p id="stats"></p>
+        <ol id="list"></ol>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
